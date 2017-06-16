@@ -1,5 +1,5 @@
 # Welcome to the NewTCS wiki!
 
-[[Requirements | DataArchiveRequirements]]
+[[Requirements | NewTCSRequirements]]
 
-[[Use Cases | DataArchiveUseCases]]
+[[Use Cases | NewTCSUseCases]]
