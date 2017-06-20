@@ -1,1 +1,1 @@
-[[Write a couple of examples based on our own experience|ListOfUseCases]]
+[[Some example use cases|ListOfUseCases]]
