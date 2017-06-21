@@ -6,7 +6,7 @@
   * _Why is it desirable_
     * To study the spectral variation of the coma/tail (with long slit spectrograph)
   * _Constraints_:
-    * The angular separation vary rapidly when it is close to the Earth (geometric effect) and the Sun (change of tail direction)
+    * The angular separation/"position angle" vary rapidly when it is close to the Earth (geometric effect) and the Sun (change of tail direction)
     * Require good (or constantly updating) knowledge on the physical distance, size and orbit of the comet
 
 **2. Can I have [source position] centred on pixel (x, y)?**
@@ -18,19 +18,19 @@
     * If it is not always achievable, it wastes a lot of acquisition time
     * rotation angle of the telescope
 
-**. ...?**
+**3. Can I have the image taken defocused?**
   * _Desired Results_
-    * 
+    * Having images taken slightly out of focus.
   * _Why is it desirable_
-    * 
+    * Defocused observations are standard in transit observations of exoplanets in order to avoid saturation and maximise photometric precision
   * _Constraints_:
-    * 
+    * How defocused does an observer need?
 
-**. ...?**
+**4. Can I coordinate simultaneous observations with other telescopes?**
   * _Desired Results_
-    * 
+    * Coordinated observations with other telescope facilities.
   * _Why is it desirable_
-    * 
+    * For simultaneous observation of multi-wavelength seconds to minutes scale variation (e.g. Astroseismology, exoplanet atmospheric system)
   * _Constraints_:
     * 
 
@@ -52,13 +52,13 @@
   * _Constraints_:
     * 
 
-**. ...?**
+**2. The autoguider is not working, is the telescope blind pointing + blind tracking good enough for short exposures?**
   * _Desired Results_
-    * 
+    * Allow job allocation when the autoguider is down
   * _Why is it desirable_
-    * 
+    * Maximise telescope "up" time
   * _Constraints_:
-    * 
+    * Extra iterations in setting up the pointing model during twilight(?)
 
 **. ...?**
   * _Desired Results_
