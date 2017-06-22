@@ -60,7 +60,7 @@
   * _Constraints_:
     * Extra iterations in setting up the pointing model during twilight(?)
 
-**. ...?**
+**3. Do you accept visitor instruments?**
   * _Desired Results_
     * 
   * _Why is it desirable_
@@ -68,13 +68,15 @@
   * _Constraints_:
     * 
 
-**. ...?**
+**4. (During day time) can I re-run the operations on a specified night?**
   * _Desired Results_
     * 
   * _Why is it desirable_
-    * 
+    * Diagnosis of an unknown source of error, which may be identified by a staff on site
+    * Testing the stability of the system
+    * As a dummy run after bug fixes
   * _Constraints_:
-    * 
+    * Is a full run necessary?
 
 **. ...?**
   * _Desired Results_
