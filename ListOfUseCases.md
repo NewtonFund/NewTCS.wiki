@@ -34,6 +34,30 @@
   * _Constraints_:
     * 
 
+**5. Can I track the Sun/Lagrange point objects/man-made objects/NEOs/satellites of solar system objects?**
+  * _Desired Results_
+    * Non-sidereal tracking in any given rate and direction are possible.
+  * _Why is it desirable_
+    * This is necessary to study targets in the terrestrial neighbourhood.
+  * _Constraints_:
+    * 
+
+**6. Can the telescope decide the most optimal tessellation for mosaic imaging?**
+  * _Desired Results_
+    * Return an imaged area with close to 100% fill factor
+  * _Why is it desirable_
+    * Imperfect fill factor on the focal plan lead to loss of science data, a "perfect" knowledge of the instrument condition is needed to produce a complete mosaic.
+  * _Constraints_:
+    * 
+
+**7. Can it slew to any named object?**
+  * _Desired Results_
+    * Named object resolver would be available (probably at a higher level program?)
+  * _Why is it desirable_
+    * 
+  * _Constraints_:
+    * 
+
 **. ...?**
   * _Desired Results_
     * 
@@ -42,9 +66,11 @@
   * _Constraints_:
     * 
 
+
+
 *** Engineering Driven ***
 
-**1. Is there a drift scan mode?**
+**1. Is there a drift scan mode (in any direction? at varying rate?)?**
   * _Desired Results_
     * Allow drift scanning in any requested direction
   * _Why is it desirable_
@@ -60,7 +86,7 @@
   * _Constraints_:
     * Extra iterations in setting up the pointing model during twilight(?)
 
-**3. Do you accept visitor instruments?**
+**3. Do you accept visitor instruments (Coronographer, MOS, Lucky Imaging? etc..)?**
   * _Desired Results_
     * 
   * _Why is it desirable_
@@ -78,15 +104,25 @@
   * _Constraints_:
     * Is a full run necessary?
 
-**. ...?**
+**5. Can I supply my own user-defined co-ordinate system**
   * _Desired Results_
     * 
   * _Why is it desirable_
-    * 
+    * An observer can define their coordinate system with the 'equator' aligning with a tidal stream
+    * Easy to repeat observations performed on e.g. SDSS
+    * B1950, J2050 system?
   * _Constraints_:
     * 
 
-**. ...?**
+**6. Is it possible to use reduced accuracy in certain aspect (mostly higher order correction terms)?**
+  * _Desired Results_
+    * 
+  * _Why is it desirable_
+    * Computation of all correction terms is limited by the computing power available at the telescope
+  * _Constraints_:
+    *
+
+**6. Is it portable to a Coelostat telescope (or other special purpose telescope e.g. Large Zenith Telescope)?**
   * _Desired Results_
     * 
   * _Why is it desirable_
