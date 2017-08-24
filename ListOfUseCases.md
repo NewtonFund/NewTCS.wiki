@@ -1,4 +1,4 @@
-*** Science Driven ***
+***Science Driven***
 
 **1. Can I track the comet tail at 10 comet radii from the nucleus (in a time-dependent direction)?**
   * _Desired Results_
@@ -42,7 +42,7 @@
   * _Constraints_:
     * 
 
-**6. Can the telescope decide the most optimal tessellation for mosaic imaging?**
+**6. (Imaging only) Can the telescope decide the most optimal tessellation for mosaic imaging?**
   * _Desired Results_
     * Return an imaged area with close to 100% fill factor
   * _Why is it desirable_
@@ -58,6 +58,16 @@
   * _Constraints_:
     * 
 
+**8. Can I supply my own user-defined co-ordinate system**
+  * _Desired Results_
+    * 
+  * _Why is it desirable_
+    * An observer can define their coordinate system with the 'equator' aligning with a tidal stream
+    * Easy to repeat observations performed on e.g. SDSS
+    * B1950, J2050 system?
+  * _Constraints_:
+    * 
+
 **. ...?**
   * _Desired Results_
     * 
@@ -68,9 +78,9 @@
 
 
 
-*** Engineering Driven ***
+***Engineering Driven***
 
-**1. Is there a drift scan mode (in any direction? at varying rate?)?**
+**1. (Imaging only) Is there a drift scan mode (in any direction? at varying rate?)?**
   * _Desired Results_
     * Allow drift scanning in any requested direction
   * _Why is it desirable_
@@ -98,23 +108,13 @@
   * _Desired Results_
     * 
   * _Why is it desirable_
-    * Diagnosis of an unknown source of error, which may be identified by a staff on site
+    * Diagnosis of an unknown source of error, which may be identified by a (different) staff on site
     * Testing the stability of the system
     * As a dummy run after bug fixes
   * _Constraints_:
     * Is a full run necessary?
 
-**5. Can I supply my own user-defined co-ordinate system**
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * An observer can define their coordinate system with the 'equator' aligning with a tidal stream
-    * Easy to repeat observations performed on e.g. SDSS
-    * B1950, J2050 system?
-  * _Constraints_:
-    * 
-
-**6. Is it possible to use reduced accuracy in certain aspect (mostly higher order correction terms)?**
+**5. Is it possible to use reduced accuracy in certain aspect (mostly higher order correction terms)?**
   * _Desired Results_
     * 
   * _Why is it desirable_
@@ -130,3 +130,30 @@
   * _Constraints_:
     * 
 
+
+
+***Integration with Scheduler and Archive***
+
+**1. An observer collected all the required data with an hour to spare. Can the telescope enter service mode that collects data for the previously failed observation (or other known timed event, e.g. occultation, transit, asteroid/dwarf planets)**
+  * _Desired Results_
+    * 
+  * _Why is it desirable_
+    * 
+  * _Constraints_:
+    * 
+
+**2. (Imaging only) The field of view can cover another interesting object, is it possible to prompt the observer requesting to move the pointing slightly off the target to include the second target for legacy science?**
+  * _Desired Results_
+    * 
+  * _Why is it desirable_
+    * 
+  * _Constraints_:
+    * 
+
+**3. Prompt the observer if objects within a certain radius (e.g. 5 arcminutes) were observed in the past.**
+  * _Desired Results_
+    * 
+  * _Why is it desirable_
+    * 
+  * _Constraints_:
+    * 
