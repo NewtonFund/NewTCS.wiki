@@ -68,6 +68,19 @@
   * _Constraints_:
     * 
 
+**. I want to measure the parallax of a number of objects.**
+  * _Desired Results_
+    * Decide what is the maximum parallactic factor the telescope can offer, which is of particular importance to relatively southern objects
+    * Decide when to take the exposure such that the maximum parallactic factor is at least, say, 0.75
+    * Higher chance to be scheduled on the days with the parallactic factor close to 1.0
+  * _Why is it desirable_
+    * Ground-based telescope will outperform Gaia below V~19-20 (depending on spectral type)
+    * Surveys by LSST and Pan-STARRS have blind spots where the maximum parallactic factors of some objects can be smaller than 0.5 due to other science requirement and weather
+  * _Constraints_:
+    * It requires multi-semester observations (ideally spanning over 1.5 years)
+    * Require very good seeing
+    * High orders field corrections for accurate relative astrometry
+
 **. ...?**
   * _Desired Results_
     * 
