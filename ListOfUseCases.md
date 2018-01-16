@@ -89,26 +89,29 @@
   * _Constraints_:
     * 
 
-**10. I want to offset the telescope in the XY coordinate system of my instrument
+**10. I want to offset the telescope in the XY coordinate system of my instrument.**
 
-**11. I want to offset the telescope in the RA/DEC coordinate system
+**11. I want to offset the telescope in the RA/DEC coordinate system.**
 
-**12. I want to offset the telescope in the ALT/AZ coordinate system
+**12. I want to offset the telescope in the ALT/AZ coordinate system.**
 
-**13. How long until I hit an axis limit?
+**13. How long until I hit an axis limit?**
 
-**14. Should I unwrap a limit when a slew is requested?
+**14. Should I unwrap a limit when a slew is requested?**
 
-**15. I have two auto guiders.  Can I improve my auto guiding (e.g. by correcting rotator errors?)
+**15. I have two auto guiders.  Can I improve my auto guiding (e.g. by correcting rotator errors?)**
 
-**16. I have a tip-tilt secondary mirror.  How do I use it?
+**16. I have a tip-tilt secondary mirror.  How do I use it?**
 
 **17. To acquire an IR only target, I want to use the autoguider to acquire on a nearby visible target
-and then do an offset to put the IR target at a position on the instrument (not autoguider) focal plane.
+and then do an offset to put the IR target at a position on the instrument (not autoguider) focal plane.**
 
-**18.  How do I get out of an axis limit?
+**18.  How do I get out of an axis limit?**
 
-**19.  How do I acquire pointing model data?  
+**19.  How do I acquire pointing model data?**  
+
+**20.  There has been an earthquake.  Do I have to do a whole new pointing model or is there a simpler calibration I can do?
+
 
 ** To acquire a faint target, I want to point the instrument to a nearby bright target and then do a blind offset
 
