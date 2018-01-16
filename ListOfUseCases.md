@@ -110,7 +110,7 @@ and then do an offset to put the IR target at a position on the instrument (not 
 
 **19.  How do I acquire pointing model data?**  
 
-**20.  There has been an earthquake.  Do I have to do a whole new pointing model or is there a simpler calibration I can do?
+**20.  There has been an earthquake.  Do I have to do a whole new pointing model or is there a simpler calibration I can do?**
 
 
 ** To acquire a faint target, I want to point the instrument to a nearby bright target and then do a blind offset
