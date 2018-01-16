@@ -112,8 +112,11 @@ and then do an offset to put the IR target at a position on the instrument (not 
 
 **20.  There has been an earthquake.  Do I have to do a whole new pointing model or is there a simpler calibration I can do?**
 
+**21. To acquire a faint target, I want to point the instrument to a nearby bright target and then do a blind offset**
 
-** To acquire a faint target, I want to point the instrument to a nearby bright target and then do a blind offset
+**22.  I want to offset the telescope in the instrument XY focal plane while maintaining auto guiding.**
+
+
 
 ***Engineering Driven***
 
