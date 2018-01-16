@@ -68,7 +68,7 @@
   * _Constraints_:
     * 
 
-**. I want to measure the parallax of a number of objects.**
+**9. I want to measure the parallax of a number of objects.**
   * _Desired Results_
     * Decide what is the maximum parallactic factor the telescope can offer, which is of particular importance to relatively southern objects
     * Decide when to take the exposure such that the maximum parallactic factor is at least, say, 0.75
@@ -89,22 +89,26 @@
   * _Constraints_:
     * 
 
-** I want to offset the telescope in the XY coordinate system of my instrument
+**10. I want to offset the telescope in the XY coordinate system of my instrument
 
-** I want to offset the telescope in the RA/DEC coordinate system
+**11. I want to offset the telescope in the RA/DEC coordinate system
 
-** I want to offset the telescope in the ALT/AZ coordinate system
+**12. I want to offset the telescope in the ALT/AZ coordinate system
 
-** How long until I hit an axis limit?
+**13. How long until I hit an axis limit?
 
-** Should I unwrap a limit when a slew is requested?
+**14. Should I unwrap a limit when a slew is requested?
 
-** I have two auto guiders.  Can I improve my auto guiding (e.g. by correcting rotator errors?)
+**15. I have two auto guiders.  Can I improve my auto guiding (e.g. by correcting rotator errors?)
 
-** I have a tip-tilt secondary mirror.  How do I use it?
+**16. I have a tip-tilt secondary mirror.  How do I use it?
 
-** To acquire an IR only target, I want to use the autoguider to acquire on a nearby visible target
+**17. To acquire an IR only target, I want to use the autoguider to acquire on a nearby visible target
 and then do an offset to put the IR target at a position on the instrument (not autoguider) focal plane.
+
+**18.  How do I get out of an axis limit?
+
+**19.  How do I acquire pointing model data?  
 
 ** To acquire a faint target, I want to point the instrument to a nearby bright target and then do a blind offset
 
