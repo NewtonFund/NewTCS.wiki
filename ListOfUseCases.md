@@ -197,3 +197,5 @@ and then do an offset to put the IR target at a position on the instrument (not 
     * 
   * _Constraints_:
     * 
+
+**4. Support Astronomer should be able to add new avoidance zone easily for certain instrument, for example, stray light is particularly bad when it is 80-100 degrees from the Moon, fire escape light etc.
