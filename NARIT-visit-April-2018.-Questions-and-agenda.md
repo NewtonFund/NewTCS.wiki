@@ -24,6 +24,8 @@ Is comms to/from the ACS _always_ from the same place? I.e., are _all_ comms to 
 
 Single autoguider or multiple autoguiders?
 
+AG guide packets are always interpreted as Az,Alt errors, never rotation errors?
+
 Expected timescale to use the second Nasmyth?
 
 Provide NARIT use cases that we can collaboratively encode into this command set there in the meeting rather than just using our [[ListOfUseCases]] ([[UseCaseImplementations]]).
@@ -41,4 +43,3 @@ I think we start from high level questions about functionality they need, lookin
 2) I don't think the mechatronics team will immediately know the answers off-hand and will need time to find the people who do.
 
 I think the questions about formatting JSON, how many computers there are etc etc can be looked at later and are more likely to generate quick definitive agreement.
-
