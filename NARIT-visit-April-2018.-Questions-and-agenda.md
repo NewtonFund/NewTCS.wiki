@@ -10,7 +10,7 @@ Non-safety interlocks. The ACS only considers interlocks that are specifically a
 
 We have two design paradigms on the table. One is a command 'set' and the other is to wrap all requests into just SET/GET requests. Discuss the pros and cons of each and agree on one.
 
-Zej as philosophical/design issues with the publish/subscribe paradigm. I failed to understand the point being made. Zej, can you specify the questions here?
+Zej has philosophical/design issues with the publish/subscribe paradigm. I failed to understand the point being made. Zej, can you specify the questions here?
 
 Scope of this ACS is TNT only? That's probably a statement for the 'pointy-head document' rather than here.
 
