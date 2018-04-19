@@ -26,4 +26,6 @@ Expected timescale to use the second Nasmyth?
 
 Provide NARIT use cases that we can collaboratively encode into this command set there in the meeting rather than just using our [[ListOfUseCases]] ([[UseCaseImplementations]]).
 
+Clarify each side of the ICD's understanding and response to commands arriving out of sequence. (NodeID vs MsgSequence) 
+
 ## Proposed agenda
