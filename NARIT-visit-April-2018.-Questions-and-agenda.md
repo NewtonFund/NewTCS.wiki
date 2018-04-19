@@ -12,6 +12,8 @@ Is comms to/from the ACS 'always' from the same place? I.e., are 'all' comms to 
 
 Single autoguider or multiple autoguiders?
 
-Expected timescale to use the seconds Nasmyth?
+Expected timescale to use the second Nasmyth?
+
+Provide NARIT use cases that we can collaboratively encode into this command set there in the meeting rather than just using our [[ListOfUseCases]] ([[UseCaseImplementations]]).
 
 ## Proposed agenda
