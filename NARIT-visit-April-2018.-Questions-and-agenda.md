@@ -4,11 +4,11 @@ Error handling and reporting
 
 Auxiliary mechanisms (Focus. Deliberate secondary mirror tip-tilt. Science fold pickoff mirror. Primary mirror cover.) and control flow. Which (if any) will pass through the ACS? Some system somewhere (not the ACS) must have a state model that decides things like, "I cannot start the exposure until the focus gets to the correct position, but I can be moving the science fold pick-off mirror at the same time as the focus."
 
-Safety interlocks. The ACS has no control of safety critical functions. The ACS **never moves any mechanism**, not even the axes. The ACS tells the controllers where they want to be but **makes no statement at all as to whether it is currently safe to move the telescope there**. The ACS knows _nothing_ about whether someone's head is in the way of the telescope.
+Safety interlocks. The ACS has no control of safety critical functions. The ACS **never moves any mechanism**, not even the axes. The ACS tells the controllers where they would need to be to make the observation but **makes no statement at all as to whether it is currently safe to move the telescope there**. The ACS knows _nothing_ about whether someone's head is in the way of the telescope.
 
-Non-safety interlocks
+Non-safety interlocks. The ACS only considers interlocks that are specifically astrometric. For example, the ACS does generate errors if the main drive axes are going to go beyond configured software limits. The ACS does not generate errors for any auxiliary mechanisms (e.g., mirror cover closed, focus not yet in position). The telescope state model exists outside the ACS scope.
 
-We have two design paradigms on the table. One is a command set and the other is to wrap all requests into SET/GET requests. Discuss the pros and cons of each and agree on one.
+We have two design paradigms on the table. One is a command 'set' and the other is to wrap all requests into just SET/GET requests. Discuss the pros and cons of each and agree on one.
 
 Zej as philosophical/design issues with the publish/subscribe paradigm. I failed to understand the point being made. Zej, can you specify the questions here?
 
