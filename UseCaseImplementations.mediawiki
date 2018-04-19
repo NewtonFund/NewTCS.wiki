@@ -4,7 +4,25 @@ These are attempts to encode the use cases ([[ListOfUseCases]]) in the current A
 ----
 2
 ----
-3 "Defocus"
+3 "Defocus secondary mirror by 1mm"
+ ACS:TrackInit
+   TrackRA=6.7524778
+   TrackDec=-16.7161111
+   TrackEquinox=J2000
+   TrackEpoch=2000-01-01T11:58:55.816
+   TrackRotFrame=celestial
+   TrackRotAngle=0
+   TrackFreq=20
+   TrackDest=<IP of the NARIT command broker>
+
+Something else (not the ACS) needs to start the AG after we arrive at the target
+
+Wait until mirror gets in position
+
+Now I am free to start the exposures
+
+* There are no ACS commands ''required'' for defocus observations
+* Optionally the hardware level controllers are free to send <code>AxisInfo,AxisFocus=xxx</code> messages which might hypothetically impact on the pointing.
 ----
 4
 ----
