@@ -2,9 +2,9 @@
 
 Error handling and reporting
 
-Auxiliary mechanisms (Focus. Deliberate secondary mirror tip-tilt. Science fold pickoff mirror. Primary mirror cover.) and control flow. Which (if any) will pass through the ACS? Some system somewhere (not the ACS) must have a state model that decides things like, 'I cannot start the exposure until the focus gets to the correct position, but I can be moving the science fold pick-off mirror at the same time as the focus.'
+Auxiliary mechanisms (Focus. Deliberate secondary mirror tip-tilt. Science fold pickoff mirror. Primary mirror cover.) and control flow. Which (if any) will pass through the ACS? Some system somewhere (not the ACS) must have a state model that decides things like, "I cannot start the exposure until the focus gets to the correct position, but I can be moving the science fold pick-off mirror at the same time as the focus."
 
-Safety interlocks. The ACS has no control of safety critical functions. The ACS ''never moves any mechanism'', not even the axes. The ACS tells the controllers where they want to be but ''makes no statement at all as to whether it is currently safe to move the telescope there''. The ACS knows 'nothing' about whether someone's head is in the way of the telescope.
+Safety interlocks. The ACS has no control of safety critical functions. The ACS **never moves any mechanism**, not even the axes. The ACS tells the controllers where they want to be but **makes no statement at all as to whether it is currently safe to move the telescope there**. The ACS knows _nothing_ about whether someone's head is in the way of the telescope.
 
 Non-safety interlocks
 
@@ -14,11 +14,11 @@ Zej as philosophical/design issues with the publish/subscribe paradigm. I failed
 
 Scope of this ACS is TNT only? That's probably a statement for the 'pointy-head document' rather than here.
 
-There is no ''unwrap'' command. There is TrackDuration in TrackInit, but do we need to be able to force an unwrap or force a maximum wrap?
+There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap?
 
 Is the 'TCS' machine guaranteed to be a single physical hardware including both TCS and ACS functions? 
 
-Is comms to/from the ACS 'always' from the same place? I.e., are 'all' comms to the ACS via some kind of command broker / command centre or can there be messages from distributed systems? Autoguiders? GUI? Axis Controllers?
+Is comms to/from the ACS _always_ from the same place? I.e., are _all_ comms to the ACS via some kind of command broker / command centre or can there be messages from distributed systems? Autoguiders? GUI? Axis Controllers?
 
 Single autoguider or multiple autoguiders?
 
