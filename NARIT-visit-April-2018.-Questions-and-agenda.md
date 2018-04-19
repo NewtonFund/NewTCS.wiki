@@ -14,7 +14,7 @@ Zej has philosophical/design issues with the publish/subscribe paradigm. I faile
 
 Scope of this ACS is TNT only? That's probably a statement for the 'pointy-head document' rather than here.
 
-There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap?
+There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction?
 
 Is the 'TCS' machine guaranteed to be a single physical hardware including both TCS and ACS functions? 
 
