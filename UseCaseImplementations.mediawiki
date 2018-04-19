@@ -20,16 +20,15 @@ These are attempts to encode the use cases ([[ListOfUseCases]]) in the current A
    OffsetX=10000
    OffsetY=0
 
- Something else (not the ACS) needs to start the AG after we arrive at the target
+Something else (not the ACS) needs to start the AG after we arrive at the target
 
- Wait until AG has locked itself
+Wait until AG has locked itself
 
  ACS:AGDatum
 
- Now I am free to start the exposures
+Now I am free to start the exposures
 
-* Why is TrackEpoch mandatory? If not using non-sid tracking then what does it mean? Above I have put the definition of the J2000 reference point, but another sensible choice might be now.
+* Why is <code>TrackEpoch</code> mandatory? If not using non-sid tracking then what does it mean? Above I have put the definition of the J2000 reference point, but another sensible choice might be now.
 * Do I have free choice of whether to send the TrackOffset immediately after the TrackInit or wait until we get there?
-* Did the offset get applied? I never sent a TrackInit,TrackUseOff=true
-* Am I actually guiding above? I never sent a TrackInit,TrackUseAG=true
-
+* Did the offset get applied? I never sent a <code>TrackInit,TrackUseOff=true</code>
+* Am I actually guiding above? I never sent a <code>TrackInit,TrackUseAG=true</code>. If I send <code>TrackInit,TrackUseAG=true</code> at the end have I undone the offset?
