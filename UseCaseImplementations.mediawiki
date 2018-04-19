@@ -1,7 +1,30 @@
 These are attempts to encode the use cases ([[ListOfUseCases]]) in the current ACS command set.
 
+1
 ----
-
+2
+----
+3 Defocus
+----
+4
+----
+5 
+----
+6 "Automated mosaic tiling"
+* Not available.
+* Not an ACS function.
+----
+7 "Named objects"
+* Not available.
+* Not an ACS function.
+----
+8 "Arbitrary coordinate systems"
+* Not available.
+* I believe we discussed and excluded this as out of scope. Should be removed from the use case list?
+----
+9 "Measuring parallax"
+* Isn't this entirely scheduler function? I don't really understand what this use case wants from an ACS or TCS.
+----
 10. "offset the telescope 10 arcsec in X coordinate of my instrument"
 
  ACS:TrackInit
@@ -32,3 +55,19 @@ Now I am free to start the exposures
 * Do I have free choice of whether to send the TrackOffset immediately after the TrackInit or wait until we get there?
 * Did the offset get applied? I never sent a <code>TrackInit,TrackUseOff=true</code>
 * Am I actually guiding above? I never sent a <code>TrackInit,TrackUseAG=true</code>. If I send <code>TrackInit,TrackUseAG=true</code> at the end have I undone the offset?
+
+----
+
+11
+
+----
+
+12
+
+----
+
+13
+
+----
+
+14
