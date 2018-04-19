@@ -28,6 +28,6 @@ Provide NARIT use cases that we can collaboratively encode into this command set
 
 Clarify each side of the ICD's understanding and response to commands arriving out of sequence. (NodeID vs MsgSequence) 
 
-Do axis encoders need calibrating every night. I.e., the `POINT CALIB` command.
+Do axis encoders need calibrating every night? I.e., the `POINT CALIB` command.
 
 ## Proposed agenda
