@@ -2,11 +2,11 @@
 
 Error handling and reporting
 
-Auxiliary mechanisms (Focus. Deliberate secondary mirror tip-tilt. Science fold pickoff mirror. Primary mirror cover.) and control flow. Which (if any) will pass through the ACS? Some system somewhere (not the ACS) must have a state model that decides things like, "I cannot start the exposure until the focus gets to the correct position, but I can be moving the science fold pick-off mirror at the same time as the focus."
+Auxiliary mechanisms (Focus. Dome slit. Dome rotation. Deliberate secondary mirror tip-tilt. Science fold pickoff mirror. Primary mirror cover.) and control flow. Which (if any) will pass through the ACS? Some system somewhere (not the ACS) must have a state model that decides things like, "I cannot start the exposure until the focus gets to the correct position, but I can be moving the science fold pick-off mirror at the same time as the focus."
 
 Safety interlocks. The ACS has no control of safety critical functions. The ACS **never moves any mechanism**, not even the axes. The ACS tells the controllers where they would need to be to make the observation but **makes no statement at all as to whether it is currently safe to move the telescope there**. The ACS knows _nothing_ about whether someone's head is in the way of the telescope.
 
-Non-safety interlocks. The ACS only considers interlocks that are specifically astrometric. For example, the ACS does generate errors if the main drive axes are going to go beyond configured software limits. The ACS does not generate errors for any auxiliary mechanisms (e.g., mirror cover closed, focus not yet in position). The telescope state model exists outside the ACS scope. 
+Non-safety interlocks. The ACS only considers interlocks that are specifically astrometric. For example, the ACS does generate errors if the main drive axes are going to go beyond configured software limits. The ACS does not generate errors for any auxiliary mechanisms (e.g., mirror cover closed, dome closed, focus not yet in position). The telescope state model exists outside the ACS scope. 
 
 The ACS provides no controller profiling. I.e., it knows nothing about safe current or torque limits of motors and makes no distinction between demanding moves of sub-arcond or the opposite side of the sky.
 
