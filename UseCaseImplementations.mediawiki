@@ -72,7 +72,7 @@ ACS is expecting to be receiving <code>AxisInfo</code> messages and may enter a 
    OffsetX=10000
    OffsetY=0
 
-Something else (not the ACS) needs to start the AG '''after we arrive at the target'''
+Something else (not the ACS) needs to start the AG ''after we arrive at the target''
 
 Wait until AG has locked itself
 
@@ -94,7 +94,9 @@ Now I am free to start the exposures
 * All other questions in case 10 apply here too
 ----
 
-13
+13 "How long until I hit an axis limit?"
+* Not available.
+
 
 ----
 
