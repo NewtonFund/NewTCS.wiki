@@ -24,7 +24,7 @@ Is comms to/from the ACS _always_ from the same place? I.e., are _all_ comms to 
 
 Single autoguider or multiple autoguiders?
 
-AG guide packets are always interpreted as Az,Alt errors, never rotation errors?
+AG guide packets are always interpreted as Az,Alt errors, never rotation or optic tip-tilt errors?
 
 Expected timescale to use the second Nasmyth?
 
