@@ -39,5 +39,6 @@ As well as agenda, who will attend? I wrote something about this a while ago, bu
 I think we start from high level questions about functionality they need, looking at the details of Zej's command set and implementing their use cases. I say that for two reasons. 
 1) Science motivation and requirements should drive the low level design, not vice versa. 
 2) I don't think the mechatronics team will immediately know the answers off-hand and will need time to find the people who do.
+
 I think the questions about formatting JSON, how many computers there are etc etc can be looked at later and are more likely to generate quick definitive agreement.
 
