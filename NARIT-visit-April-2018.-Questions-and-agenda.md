@@ -33,3 +33,11 @@ Clarify each side of the ICD's understanding and response to commands arriving o
 Do axis encoders need calibrating every night? I.e., the `POINT CALIB` command.
 
 ## Proposed agenda
+
+As well as agenda, who will attend? I wrote something about this a while ago, but cannot remember where. I am not sure if we are going to be able to get everyone together the entire time, but we do at least need access to input from individuals who represent i] software (Pakawat?), ii] controllers (TGI?), iii] night operations (a telescope operator?). 
+
+I think we start from high level questions about functionality they need, looking at the details of Zej's command set and implementing their use cases. I say that for two reasons. 
+1) Science motivation and requirements should drive the low level design, not vice versa. 
+2) I don't think the mechatronics team will immediately know the answers off-hand and will need time to find the people who do.
+I think the questions about formatting JSON, how many computers there are etc etc can be looked at later and are more likely to generate quick definitive agreement.
+
