@@ -5,6 +5,10 @@ These are attempts to encode the use cases ([[ListOfUseCases]]) in the current A
 2
 ----
 3 "Defocus secondary mirror by 1mm"
+* There are no ACS commands ''required'' for defocus observations.
+* Focus is out of scope of the ACS
+* Optionally the hardware level controllers are free to send <code>AxisInfo,AxisFocus=xxx</code> messages which might hypothetically impact on the pointing.
+
  ACS:TrackInit
    TrackRA=6.7524778
    TrackDec=-16.7161111
@@ -15,14 +19,17 @@ These are attempts to encode the use cases ([[ListOfUseCases]]) in the current A
    TrackFreq=20
    TrackDest=<IP of the NARIT command broker>
 
-Something else (not the ACS) needs to start the AG after we arrive at the target
+ACS starts sending <code>AxisDemand</code> messages 20 times per second.
+
+ACS is expecting to be receiving <code>AxisInfo</code> messages and may enter a fail state if it does not.
+
+Something else (not the ACS) needs to tell the secondary to move
 
 Wait until mirror gets in position
 
 Now I am free to start the exposures
 
-* There are no ACS commands ''required'' for defocus observations
-* Optionally the hardware level controllers are free to send <code>AxisInfo,AxisFocus=xxx</code> messages which might hypothetically impact on the pointing.
+
 ----
 4
 ----
@@ -55,13 +62,17 @@ Now I am free to start the exposures
    TrackFreq=0.2
    TrackDest=<IP of the NARIT command broker>
 
+ACS starts sending <code>AxisDemand</code> messages once every five seconds.
+
+ACS is expecting to be receiving <code>AxisInfo</code> messages and may enter a fail state if it does not.
+
  ACS:TrackOffset
    OffsetType=fixed
    OffsetFrame=instrument 
    OffsetX=10000
    OffsetY=0
 
-Something else (not the ACS) needs to start the AG after we arrive at the target
+Something else (not the ACS) needs to start the AG '''after we arrive at the target'''
 
 Wait until AG has locked itself
 
