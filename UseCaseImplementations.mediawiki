@@ -179,7 +179,7 @@ Wait for science exposure to complete
    OffsetX=0
    OffsetY=0
 
-* If that final <code>TrackCorr</code> were omitted then the 'correction' would still be in force for the nest slew which may or may not be what the observer wanted depending on local circumstances?
+* If that final <code>TrackCorr</code> were omitted then the 'correction' would still be in force for the next slew which may or may not be what the observer wanted depending on local circumstances?
 
 ----
 22. "Offset 120 arcsec by Y in instrument plane to mosaic frames while maintaining auto guiding"
