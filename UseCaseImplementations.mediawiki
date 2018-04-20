@@ -1,8 +1,11 @@
 These are attempts to encode the use cases ([[ListOfUseCases]]) in the current ACS command set.
 
-1
+1 "Simple non-siderial tracking"
+* Zej is putting a worked example in the ICS doc.
 ----
-2
+2 "Source centred on a specific pixel (x, y)"
+* Doing exactly this is illustrated in use case 21
+* It is not an automated feature of the ACS though. The iteration, decision making and command sequencing is out of scope of the ACS.
 ----
 3 "Defocus secondary mirror by 1mm"
 * There are no ACS commands ''required'' for defocus observations.
@@ -28,11 +31,13 @@ Something else (not the ACS) needs to tell the secondary to move
 Wait until mirror gets in position
 
 Now I am free to start the exposures
-
 ----
-4
+4 "Coordinate multiple telescopes"
+* Out of scope.
+* This interface is designed to be appropriate to a single supervisory system that is driving multiple telescopes simultaneously so it certainly supports the concept but that coordination is entirely outside the ACS scope.
 ----
-5 
+5 "Non-linear, non-siderial tracking"
+* Yes possible. Zej is looking at a worked example to put in the ICD.
 ----
 6 "Automated mosaic tiling"
 * Out of scope.
@@ -57,15 +62,20 @@ Now I am free to start the exposures
    TrackRA=6.7524778
    TrackDec=-16.7161111
    TrackEquinox=J2000
-   TrackEpoch=2000-01-01T11:58:55.816
    TrackRotFrame=celestial
    TrackRotAngle=0
    TrackFreq=0.2
    TrackDest=<IP of the NARIT command broker>
+   TrackUseAG=false
 
-ACS starts sending <code>AxisDemand</code> messages once every five seconds.
+ACS starts sending <code>AxisDemand</code> messages once every five seconds. It is ignoring anything that might be coming from the AG.
 
 ACS is expecting to be receiving <code>AxisInfo</code> messages and may enter a fail state if it does not.
+
+ ACS:InstInfo
+   InstName=ULTRASPEC
+   InstRotAngle=45.0
+   InstRotates=true
 
  ACS:TrackOffset
    OffsetType=fixed
@@ -75,16 +85,14 @@ ACS is expecting to be receiving <code>AxisInfo</code> messages and may enter a 
 
 Something else (not the ACS) needs to start the AG ''after we arrive at the target''
 
-Wait until AG has locked itself
+Something else (not the ACS) waits until AG has locked itself
 
  ACS:AGDatum
 
 Now I am free to start the exposures
 
-* Why is <code>TrackEpoch</code> mandatory? If not using non-sid tracking then what does it mean? Above I have put the definition of the J2000 reference point, but another sensible choice might be now.
-* Do I have free choice of whether to send the TrackOffset immediately after the TrackInit or wait until we get there?
 * Did the offset get applied? I never sent a <code>TrackInit,TrackUseOff=true</code>
-* Am I actually guiding above? I never sent a <code>TrackInit,TrackUseAG=true</code>. If I send <code>TrackInit,TrackUseAG=true</code> after the <code>AGDatum</code> have I undone the <code>TrackOffset</code>? Conversely if I send <code>TrackInit,TrackUseAG=true</code> with the original <code>TrackInit</code> doesn't that mean ACS will receive and apply AG packets before having been datum-ed?
+
 ----
 11 "Offset the telescope 10 arcsec in RA coordinate"
 * Identical to case 10 except <code>OffsetFrame=celestial</code>
@@ -231,4 +239,3 @@ Something else (not the ACS) configures instrument and starts the second integra
 * Do I need to <code>TrackUseAG=false</code> before slewing to the next target? 
 * How do I un-datum the ACS so that next time it gets a <code>AGCor</code> the ACS doesn't think that it has a vast guide error? 
 * Same comments as use case 10. I am not clear exactly which command engages the AG.
-
