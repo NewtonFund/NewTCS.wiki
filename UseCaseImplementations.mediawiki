@@ -163,7 +163,7 @@ Something else (not the ACS) inspects the resulting image, finds the reference s
 
 Something else (not the ACS) configures instrument and starts acquisition integration. Inspect the resulting image. Either accept the pointing as now correct or iterate <code>TrackCorr,OffsetType=cumulative,OffsetFrame=instrument,OffsetX=,OffsetY=</code> commands until it is.
 
-TrackOffset
+ ACS:TrackOffset
    OffsetType=fixed
    OffsetFrame=celestial 
    OffsetX=15000
