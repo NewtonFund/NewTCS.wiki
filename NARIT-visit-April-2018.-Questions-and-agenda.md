@@ -34,7 +34,7 @@ Clarify each side of the ICD's understanding and response to commands arriving o
 
 Do axis encoders need calibrating every night? I.e., the `POINT CALIB` command.
 
-How fast does the UI want to poll the ACS? What is UI screen update rate?
+How fast does the UI want to poll the ACS? What is UI screen update rate? Are there ACS efficiency issues making polling or publish-subscribe preferable?
 
 ## Proposed agenda
 
