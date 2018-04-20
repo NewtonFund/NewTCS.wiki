@@ -34,6 +34,8 @@ Clarify each side of the ICD's understanding and response to commands arriving o
 
 Do axis encoders need calibrating every night? I.e., the `POINT CALIB` command.
 
+How fast does the UI want to poll the ACS? What is UI screen update rate?
+
 ## Proposed agenda
 
 As well as agenda, who will attend? I wrote something about this a while ago, but cannot remember where. I am not sure if we are going to be able to get everyone together the entire time, but we do at least need access to input from individuals who represent i] software (Pakawat?), ii] controllers (TGI?), iii] night operations (a telescope operator?). 
