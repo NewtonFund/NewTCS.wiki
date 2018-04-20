@@ -35,19 +35,21 @@ Now I am free to start the exposures
 5 
 ----
 6 "Automated mosaic tiling"
-* Not available.
-* Not an ACS function. That is user interface.
+* Out of scope.
+* UI or scheduler function. Not an ACS function.
 ----
 7 "Named objects"
-* Not available.
-* Not an ACS function. That is user interface.
+* Out of scope.
+* UI function. Not an ACS function.
+* Technically is actually possible to read a catalogue from disk through use of the TrackRead command.
 ----
 8 "Arbitrary coordinate systems"
-* Not available.
-* I believe we discussed and excluded this as out of scope. Should be removed from the use case list?
+* Out of scope.
+* ACS ''does'' support arbitrary equinoxes, (e.g., J2010 as opposed the usual J2000) but only that one limited case of either B or J with an arbitrary equinox year.
 ----
 9 "Measuring parallax"
-* Isn't this entirely scheduler function? I don't really understand what this use case wants from an ACS or TCS.
+* Out of scope.
+* Scheduler function. Not an ACS function.
 ----
 10. "Offset the telescope 10 arcsec in X coordinate of my instrument"
 
