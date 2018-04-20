@@ -1,3 +1,5 @@
+See also RJS's first attempt at [[UseCaseImplementations|UseCaseImplementations]]
+
 ***Science Driven***
 
 **1. Can I track the comet tail at 10 comet radii from the nucleus (in a time-dependent direction)?**
@@ -90,7 +92,6 @@
     * 
 
 **10. I want to offset the telescope in the XY coordinate system of my instrument.**
-[[UseCaseImplementations|UseCaseImplementations]]
 
 **11. I want to offset the telescope in the RA/DEC coordinate system.**
 
