@@ -29,7 +29,6 @@ Wait until mirror gets in position
 
 Now I am free to start the exposures
 
-
 ----
 4
 ----
@@ -37,11 +36,11 @@ Now I am free to start the exposures
 ----
 6 "Automated mosaic tiling"
 * Not available.
-* Not an ACS function.
+* Not an ACS function. That is user interface.
 ----
 7 "Named objects"
 * Not available.
-* Not an ACS function.
+* Not an ACS function. That is user interface.
 ----
 8 "Arbitrary coordinate systems"
 * Not available.
@@ -83,7 +82,7 @@ Now I am free to start the exposures
 * Why is <code>TrackEpoch</code> mandatory? If not using non-sid tracking then what does it mean? Above I have put the definition of the J2000 reference point, but another sensible choice might be now.
 * Do I have free choice of whether to send the TrackOffset immediately after the TrackInit or wait until we get there?
 * Did the offset get applied? I never sent a <code>TrackInit,TrackUseOff=true</code>
-* Am I actually guiding above? I never sent a <code>TrackInit,TrackUseAG=true</code>. If I send <code>TrackInit,TrackUseAG=true</code> at the end have I undone the offset?
+* Am I actually guiding above? I never sent a <code>TrackInit,TrackUseAG=true</code>. If I send <code>TrackInit,TrackUseAG=true</code> after the <code>AGDatum</code> have I undone the <code>TrackOffset</code>? Conversely if I send <code>TrackInit,TrackUseAG=true</code> with the original <code>TrackInit</code> doesn't that mean ACS will receive and apply AG packets before having been datum-ed?
 ----
 11 "Offset the telescope 10 arcsec in RA coordinate"
 * Identical to case 10 except <code>OffsetFrame=celestial</code>
@@ -93,11 +92,141 @@ Now I am free to start the exposures
 * Identical to case 10 except <code>OffsetFrame=mount</code>
 * All other questions in case 10 apply here too
 ----
-
 13 "How long until I hit an axis limit?"
 * Not available.
+----
+14 "Should I unwrap a limit when a slew is requested?"
+* Cannot directly answer exactly that, but the following command will automatically favour a wrap position that allows the telescope track 300sec.
 
+ ACS:TrackInit
+   TrackRA=6.7524778
+   TrackDec=-16.7161111
+   TrackEquinox=J2000
+   TrackEpoch=2000-01-01T11:58:55.816
+   TrackRotFrame=celestial
+   TrackRotAngle=0
+   TrackFreq=20
+   TrackDest=<IP of the NARIT command broker>
+   TrackDuration=300
 
 ----
+15 "I have two auto guiders. Can I improve my auto guiding (e.g. by correcting rotator errors?)"
+* No. This is something I raised on a previous draft but I don't think it is explicitly in the document yet? 
+* "I think you need a sentence at the very start of section 3.6 saying how guiding errors are interpreted. I am assuming that any guide error is always taken to be caused by an AZM,ZD error? If you are using the WCS or full frame cross correlation methods then you can theoretically distinguish AZM,ZD errors from ROT errors, but your guide packet format does not allow transmission of a rotation error value and I am not convinced it would be robust anyway. If you are using the STAR method, centroiding on a single star in a window then it is impossible for the AG to distinguish AZM,ZD errors from ROT errors from tertiary fold errors or anything else. Traditionally guide packets have always just been assumed to be 2D and interpreted purely as main axis AZM,ZD errors. We should probably just state that explicitly."
+* You can say the same for flexure or mirror tip-tilt, though those errors would be largely corrected by Azm,ZD shifts.
+----
+16 "Tip-tilt secondary mirror"
+* Not available
+----
+17. To acquire an IR only target, I want to use the autoguider to acquire on a nearby visible target and then do an offset to put the IR target at a position on the instrument (not autoguider) focal plane.
+----
+18. How do I get out of an axis limit?
+* telescope stopped inside hardware limits and servos can accept demands
+** Send any track of slew command. Motion is not inhibited by being outside software limits. The ACS is inhibited from sending demands outside limits, but if it is outside limits it can still send a demand that is back inside limits.
+* telescope outside limits so motion inhibited by hardware or controllers
+** Cannot be recovered by ACS.
+----
+19. "Acquire pointing model data"
+* ???
+----
+20. "Recalibrate after earthquake"
+* Beyond scope of the command set. Unless you are expecting earthquakes frequently I anticipate an earthquake strong enough to change anything necessitates a re-commissioning process.
+----
+21. "Acquire faint target offset by 15,5arcsec from a bright star"
+ ACS:TrackInit
+   TrackRA=6.7524778
+   TrackDec=-16.7161111
+   TrackEquinox=J2000
+   TrackEpoch=2000-01-01T11:58:55.816
+   TrackRotFrame=celestial
+   TrackRotAngle=0
+   TrackFreq=1
+   TrackDest=<IP of the NARIT command broker>
 
-14
+ACS starts sending <code>AxisDemand</code> messages once per seconds.
+
+ACS is expecting to be receiving <code>AxisInfo</code> messages and may enter a fail state if it does not.
+
+Something else (not the ACS) sets telescope focus
+
+Something else (not the ACS) sets instrument fold mirror
+
+Something else (not the ACS) configures instrument and starts acquisition integration
+
+Something else (not the ACS) inspects the resulting image, finds the reference star, calculates an offset to move the reference star to the reference point of the focal plane. Presumably that is a slit entrance or something, but generally can be any point in the focal plane.
+
+ ACS:TrackCorr
+   OffsetType=cumulative
+   OffsetFrame=instrument 
+   OffsetX=30
+   OffsetY=55
+
+Something else (not the ACS) configures instrument and starts acquisition integration. Inspect the resulting image. Either accept the pointing as now correct or iterate <code>TrackCorr,OffsetType=cumulative,OffsetFrame=instrument,OffsetX=,OffsetY=</code> commands until it is.
+
+TrackOffset
+   OffsetType=fixed
+   OffsetFrame=celestial 
+   OffsetX=15000
+   OffsetY=5000
+
+Something else (not the ACS) configures instrument and starts science integration.
+
+Wait for science exposure to complete
+
+ ACS:TrackCorr
+   OffsetType=fixed
+   OffsetFrame=instrument 
+   OffsetX=0
+   OffsetY=0
+
+* If that final <code>TrackCorr</code> were omitted then the 'correction' would still be in force for the nest slew which may or may not be what the observer wanted depending on local circumstances?
+
+----
+22. "Offset 120 arcsec by Y in instrument plane to mosaic frames while maintaining auto guiding"
+
+ ACS:TrackInit
+   TrackRA=6.7524778
+   TrackDec=-16.7161111
+   TrackEquinox=J2000
+   TrackEpoch=2000-01-01T11:58:55.816
+   TrackRotFrame=celestial
+   TrackRotAngle=0
+   TrackFreq=1
+   TrackDest=<IP of the NARIT command broker>
+   TrackUseAG=true
+
+ACS starts sending <code>AxisDemand</code> messages once per seconds.
+
+ACS is expecting to be receiving <code>AxisInfo</code> messages and may enter a fail state if it does not.
+
+ACS is will to accept guide packets but generates no error if it does not get them
+
+Something else (not the ACS) needs to start the AG ''after we arrive at the target''
+
+Something else (not the ACS) waits until AG has locked itself
+
+AG (via the command broker or directly?) sends <code>AGCor</code> messages and ACS tries to apply them, but since it has not yet been datum-ed, what does it actually do? Is it now applying guide packets with respect to the datum on the last target that was guided? How and when does the old datum get cleared?
+
+ ACS:AGDatum
+
+ACS is now tracking and applying guide packets
+
+Something else (not the ACS) sets telescope focus
+
+Something else (not the ACS) sets instrument fold mirror
+
+Something else (not the ACS) configures instrument and starts integration
+
+ ACS:TrackOffset
+   OffsetType=fixed
+   OffsetFrame=instrument 
+   OffsetX=0
+   OffsetY=120000
+
+Something else (not the ACS) configures instrument and starts the second integration
+
+* As well as moving the axes, the 120arcsec offset is applied internally in the ACS to the AG datum so the ACS will not try to drag the telescope back to the original position. However note that the AG itself must be able to cope with the 120sec offset. That is fine for a wide-field full-frame AG but will fail for an AG dependent on a small guide window. There is no communication from the ACS to the AG to tell it that the telescope has been offset however the UI could tell the AG that at the same time as it sent the <code>TrackOffset</code> to the ACS.
+* Do I need to <code>TrackUseAG=false</code> before slewing to the next target? 
+* How do I un-datum the ACS so that next time it gets a <code>AGCor</code> the ACS doesn't think that it has a vast guide error? 
+* Same comments as use case 10. I am not clear exactly which command engages the AG.
+
