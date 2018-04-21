@@ -8,11 +8,15 @@ Safety interlocks. The ACS has no control of safety critical functions. The ACS 
 
 Non-safety interlocks. The ACS only considers interlocks that are specifically astrometric. For example, the ACS does generate errors if the main drive axes are going to go beyond configured software limits. The ACS does not generate errors for any auxiliary mechanisms (e.g., mirror cover closed, dome closed, focus not yet in position). The telescope state model exists outside the ACS scope. 
 
-The ACS provides no controller profiling. I.e., it knows nothing about safe current or torque limits of motors and makes no distinction between demanding moves of sub-arcond or the opposite side of the sky.
+ACS detects reports state transitions. It could provide more information on the cause. e.g. AG timeout.
+Would this be of use or is this already handled by the TCS?
+
+The ACS provides no controller profiling. I.e., it knows nothing about safe current or torque limits of motors and makes no distinction between demanding moves of sub-arcsecond or the opposite side of the sky.
 
 We have two design paradigms on the table. One is a command 'set' and the other is to wrap all requests into just SET/GET requests. Discuss the pros and cons of each and agree on one.
 
-Zej has philosophical/design issues with the publish/subscribe paradigm. I failed to understand the point being made. Zej, can you specify the questions here?
+Zej has philosophical/design issues with the publish/subscribe paradigm. 
+I have no objection to pub/sub. My question is how to handle delivery failures i.e. subscriber not listening so ACS/TCS state models become out of sync.
 
 Scope of this ACS is TNT only? That's probably a statement for the 'pointy-head document' rather than here.
 
