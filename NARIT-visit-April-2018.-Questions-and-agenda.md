@@ -29,9 +29,13 @@ How fast does the UI want to poll the ACS? What is UI screen update rate? Are th
 
 What are maximum wrap limits on TNT?
 
-What is demand cadence for controllers?
+Look at TrackInit command
+
+
 
 Answers
+
+What is demand cadence for controllers? _Do not really know yet. It may be more complicated but for now we are agreed that the baseline is just three axis positions at of order 100Hz._
 
 Scope of this ACS is TNT only? _NARIT say yes. TNT only_
 
@@ -46,6 +50,8 @@ Expected timescale to use the second Nasmyth? _NARIT says they want this ACS to 
 Single autoguider or multiple autoguiders? _NARIT say there is no AG for first year but but they want the ability for a single AG to exist. As soon as they get the second Nasmyth then they will install the AG as well._
 
 _NARIT will not use Windows event logger in the new software stack_
+
+_Demands will be three axis positions "now" being sent at of order 100Hz. Baseline spec is 400Hz, but we do not know that exact number_
 
 ## Proposed agenda
 
