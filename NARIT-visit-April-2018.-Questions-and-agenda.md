@@ -42,6 +42,8 @@ _NARIT says do not use tip-tilt M2 during the night. M2 is actively driven, but 
 
 Need "track here" command? _NARIT says no. They do not want "TRACK HERE" commend_
 
+_NARIT say time stamps on all states (encoder values, weather values etc) are set in the command centre being the time the command centre received the data from the underlying source. Not a time stamp generated in the underlying source itself._
+
 
 ## Proposed agenda
 
