@@ -45,6 +45,7 @@ Expected timescale to use the second Nasmyth? _NARIT says they want this ACS to 
 
 Single autoguider or multiple autoguiders? _NARIT say there is no AG for first year but but they want the ability for a single AG to exist. As soon as they get the second Nasmyth then they will install the AG as well._
 
+_NARIT will not use Windows event logger in the new software stack_
 
 ## Proposed agenda
 
