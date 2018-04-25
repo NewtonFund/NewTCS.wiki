@@ -35,6 +35,8 @@ How fast does the UI want to poll the ACS? What is UI screen update rate? Are th
 
 Need "track here" command?
 
+Do not use tip-tilt M2 during the night. M2 is actively driven, but only to keep the star in the same place to compensate for flexure etc. ACS does not have any M2 control.
+
 ## Proposed agenda
 
 As well as agenda, who will attend? I wrote something about this a while ago, but cannot remember where. I am not sure if we are going to be able to get everyone together the entire time, but we do at least need access to input from individuals who represent i] software (Pakawat?), ii] controllers (TGI?), iii] night operations (a telescope operator?). 
