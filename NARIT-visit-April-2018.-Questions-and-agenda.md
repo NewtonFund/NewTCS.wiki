@@ -17,10 +17,7 @@ Is the 'TCS' machine guaranteed to be a single physical hardware including both 
 
 Is comms to/from the ACS _always_ from the same place? I.e., are _all_ comms to the ACS via some kind of command broker / command centre or can there be messages from distributed systems? Autoguiders? GUI? Axis Controllers?
 
-
 AG guide packets are always interpreted as Az,Alt errors, never rotation, flexure or optic tip-tilt errors?
-
-Expected timescale to use the second Nasmyth?
 
 Provide NARIT use cases that we can collaboratively encode into this command set there in the meeting rather than just using our [[ListOfUseCases]] ([[UseCaseImplementations]]).
 
@@ -34,8 +31,6 @@ What are maximum wrap limits on TNT?
 
 Answers
 
-Single autoguider or multiple autoguiders? _NARIT say there is no AG for now but they would like the ability for a single AG to exist_
-
 Scope of this ACS is TNT only? _NARIT say yes. TNT only_
 
 _NARIT says do not use tip-tilt M2 during the night. M2 is actively driven, but only to keep the star in the same place to compensate for flexure etc. ACS does not have any M2 control._
@@ -43,6 +38,10 @@ _NARIT says do not use tip-tilt M2 during the night. M2 is actively driven, but 
 Need "track here" command? _NARIT says no. They do not want "TRACK HERE" commend_
 
 _NARIT say time stamps on all states (encoder values, weather values etc) are set in the command centre being the time the command centre received the data from the underlying source. Not a time stamp generated in the underlying source itself._
+
+Expected timescale to use the second Nasmyth? _NARIT says they want this ACS to handle both Nasmyth from the start. Second Nasmyth should be installed over the coming year._
+
+Single autoguider or multiple autoguiders? _NARIT say there is no AG for first year but but they want the ability for a single AG to exist. As soon as they get the second Nasmyth then they will install the AG as well._
 
 
 ## Proposed agenda
