@@ -17,7 +17,6 @@ Is the 'TCS' machine guaranteed to be a single physical hardware including both 
 
 Is comms to/from the ACS _always_ from the same place? I.e., are _all_ comms to the ACS via some kind of command broker / command centre or can there be messages from distributed systems? Autoguiders? GUI? Axis Controllers?
 
-Single autoguider or multiple autoguiders?
 
 AG guide packets are always interpreted as Az,Alt errors, never rotation, flexure or optic tip-tilt errors?
 
@@ -34,6 +33,8 @@ How fast does the UI want to poll the ACS? What is UI screen update rate? Are th
 What are maximum wrap limits on TNT?
 
 Answers
+
+Single autoguider or multiple autoguiders? _NARIT say there is no AG for now but they would like the ability for a single AG to exist_
 
 Scope of this ACS is TNT only? _NARIT say yes. TNT only_
 
