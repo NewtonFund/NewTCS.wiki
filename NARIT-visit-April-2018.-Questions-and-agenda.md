@@ -13,7 +13,7 @@ Publish/subscribe paradigm. I have no objection to pub/sub. My question is how t
 
 Scope of this ACS is TNT only?
 
-There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap. What is the cable wrap range for TNT?
+There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code>  We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap. What is the cable wrap range for TNT?
 
 Is the 'TCS' machine guaranteed to be a single physical hardware including both TCS and ACS functions? 
 
