@@ -13,7 +13,7 @@ Publish/subscribe paradigm. I have no objection to pub/sub. My question is how t
 
 Scope of this ACS is TNT only?
 
-There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code>  We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap. What is the cable wrap range for TNT?
+There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code> with a long Duration, but note that does not necessarily correctly retain all offsets that have been applied. We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap. What is the cable wrap range for TNT?
 
 Is the 'TCS' machine guaranteed to be a single physical hardware including both TCS and ACS functions? 
 
@@ -38,4 +38,3 @@ Need "track here" command?
 ## Proposed agenda
 
 As well as agenda, who will attend? I wrote something about this a while ago, but cannot remember where. I am not sure if we are going to be able to get everyone together the entire time, but we do at least need access to input from individuals who represent i] software (Pakawat?), ii] controllers (TGI?), iii] night operations (a telescope operator?). 
-
