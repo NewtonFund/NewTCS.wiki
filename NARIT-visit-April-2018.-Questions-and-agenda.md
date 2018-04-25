@@ -29,6 +29,8 @@ How fast does the UI want to poll the ACS? What is UI screen update rate? Are th
 
 What are maximum wrap limits on TNT?
 
+What is demand cadence for controllers?
+
 Answers
 
 Scope of this ACS is TNT only? _NARIT say yes. TNT only_
