@@ -11,8 +11,6 @@ We have two design paradigms on the table. One is a command 'set' and the other 
 
 Publish/subscribe paradigm. I have no objection to pub/sub. My question is how to handle delivery failures i.e. subscriber not listening so ACS/TCS state models become out of sync.
 
-Scope of this ACS is TNT only?
-
 There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code> with a long Duration, but note that does not necessarily correctly retain all offsets that have been applied. We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap. What is the cable wrap range for TNT?
 
 Is the 'TCS' machine guaranteed to be a single physical hardware including both TCS and ACS functions? 
@@ -33,9 +31,14 @@ Do axis encoders need calibrating every night? I.e., the `POINT CALIB` command.
 
 How fast does the UI want to poll the ACS? What is UI screen update rate? Are there ACS efficiency issues making polling or publish-subscribe preferable?
 
-Need "track here" command?
+Answers
 
-Do not use tip-tilt M2 during the night. M2 is actively driven, but only to keep the star in the same place to compensate for flexure etc. ACS does not have any M2 control.
+Scope of this ACS is TNT only? ''NARIT say yes. TNT only''
+
+''NARIT says do not use tip-tilt M2 during the night. M2 is actively driven, but only to keep the star in the same place to compensate for flexure etc. ACS does not have any M2 control.''
+
+Need "track here" command? ''NARIT says no. They do not want "TRACK HERE" commend''
+
 
 ## Proposed agenda
 
