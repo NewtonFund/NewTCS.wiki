@@ -58,7 +58,7 @@ AG guide packets are always interpreted as Az,Alt errors, never rotation, flexur
 
 Do axis encoders need calibrating every night? I.e., the `POINT CALIB` command. _No. TNT does not use a nightly startup pointing test._
 
-What is Az bearing? _Definitely a roller bearing. Do not know exactly what it is, but some sort of mechanical roller. Greased at a nipple. Greasing is the only routine maintenance. They generally always park in a fixed place and have never worried about denting the bearing surface there._
+What is Az bearing? _Definitely a roller bearing. Not 100% certain and will check for us, but pretty confident it is a simply, grease packed, caged roller bearing. Inserting grease at the nipple is the only routine maintenance. They generally always park in a fixed place and have never worried about denting the bearing surface there._
 
 ## Proposed agenda
 
