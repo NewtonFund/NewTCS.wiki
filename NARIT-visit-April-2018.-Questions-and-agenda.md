@@ -2,20 +2,14 @@
 
 Error handling and reporting
 
-Auxiliary mechanisms (Focus. Dome slit. Dome rotation. Deliberate secondary mirror tip-tilt. Science fold pickoff mirror. Primary mirror cover.) and control flow. Which (if any) will pass through the ACS? Some system somewhere (not the ACS) must have a state model that decides things like, "I cannot start the exposure until the focus gets to the correct position, but I can be moving the science fold pick-off mirror at the same time as the focus."
+Some system somewhere (not the ACS) must have a state model that decides things like, "I cannot start the exposure until the focus gets to the correct position, but I can be moving the science fold pick-off mirror at the same time as the focus."
 
 ACS detects reports state transitions. It could provide more information on the cause. e.g. AG timeout.
 Would this be of use or is this already handled by the TCS?
 
-We have two design paradigms on the table. One is a command 'set' and the other is to wrap all requests into just SET/GET requests. Discuss the pros and cons of each and agree on one.
-
 Publish/subscribe paradigm. I have no objection to pub/sub. My question is how to handle delivery failures i.e. subscriber not listening so ACS/TCS state models become out of sync.
 
-There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code> with a long Duration, but note that does not necessarily correctly retain all offsets that have been applied. We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap. What is the cable wrap range for TNT?
-
-Is the 'TCS' machine guaranteed to be a single physical hardware including both TCS and ACS functions? 
-
-Is comms to/from the ACS _always_ from the same place? I.e., are _all_ comms to the ACS via some kind of command broker / command centre or can there be messages from distributed systems? Autoguiders? GUI? Axis Controllers?
+What is the cable wrap range for TNT? : [There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code> with a long Duration, but note that does not necessarily correctly retain all offsets that have been applied. We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap.]
 
 AG guide packets are always interpreted as Az,Alt errors, never rotation, flexure or optic tip-tilt errors?
 
@@ -25,7 +19,6 @@ Clarify each side of the ICD's understanding and response to commands arriving o
 
 Do axis encoders need calibrating every night? I.e., the `POINT CALIB` command.
 
-How fast does the UI want to poll the ACS? What is UI screen update rate? Are there ACS efficiency issues making polling or publish-subscribe preferable?
 
 What are maximum wrap limits on TNT?
 
@@ -52,6 +45,14 @@ Single autoguider or multiple autoguiders? _NARIT say there is no AG for first y
 _NARIT will not use Windows event logger in the new software stack_
 
 _Demands will be three axis positions "now" being sent at of order 100Hz. Baseline spec is 400Hz, but we do not know that exact number_
+
+We have two design paradigms on the table. One is a command 'set' and the other is to wrap all requests into just SET/GET requests. Discuss the pros and cons of each and agree on one. _ACS command set has been re-cast in terms of Pakawat's SET/GET/SUBSCRIBE_
+
+Is the 'TCS' machine guaranteed to be a single physical hardware including both TCS and ACS functions?  _NARIT say Yes, all on one physical machine._
+
+Is comms to/from the ACS _always_ from the same place? I.e., are _all_ comms to the ACS via some kind of command broker / command centre or can there be messages from distributed systems? Autoguiders? GUI? Axis Controllers? _NARIT say the only think that ACS will ever talk to directly is the 'Command Centre'._
+
+How fast does the UI want to poll the ACS? What is UI screen update rate? Are there ACS efficiency issues making polling or publish-subscribe preferable? _Agreed baseline plan for axis demands subscribe at 400Hz and data feeds to the UI typically subscribe at 1Hz._
 
 ## Proposed agenda
 
