@@ -54,6 +54,11 @@ How fast does the UI want to poll the ACS? What is UI screen update rate? Are th
 
 What is the cable wrap range for TNT? : [There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code> with a long Duration, but note that does not necessarily correctly retain all offsets that have been applied. We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap.] _Data from the EOS delivery acceptance tests: Az ±220deg (440deg range). -224deg < Rot < 256deg (480deg range)._
 
+AG guide packets are always interpreted as Az,Alt errors, never rotation, flexure or optic tip-tilt errors. _Agreed yes this is right._
+
+Do axis encoders need calibrating every night? I.e., the `POINT CALIB` command. _No. TNT does not use a nightly startup pointing test._
+
+What is Az bearing? _Definitely a roller bearing. Do not know exactly what it is, but some sort of mechanical roller. Greased at a nipple. Greasing is the only routine maintenance. They generally always park in a fixed place and have never worried about denting the bearing surface there._
 
 ## Proposed agenda
 
