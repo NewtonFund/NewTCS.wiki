@@ -52,7 +52,7 @@ Is comms to/from the ACS _always_ from the same place? I.e., are _all_ comms to 
 
 How fast does the UI want to poll the ACS? What is UI screen update rate? Are there ACS efficiency issues making polling or publish-subscribe preferable? _Agreed baseline plan for axis demands subscribe at 400Hz and data feeds to the UI typically subscribe at 1Hz._
 
-What is the cable wrap range for TNT? : [There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code> with a long Duration, but note that does not necessarily correctly retain all offsets that have been applied. We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap.] _Data from the EOS delivery acceptance tests: Az ±220deg (440deg range). -224deg < Rot < 256deg (480deg range).
+What is the cable wrap range for TNT? : [There is no unwrap command. There is `TrackDuration` in `TrackInit`, but do we need to be able to force an unwrap or force a maximum wrap in either direction? "Unwrap" is a TCS function, not ACS. Force an unwrap through the ACS by sending <code>TrackInit</code> with a long Duration, but note that does not necessarily correctly retain all offsets that have been applied. We calculate that given a 540deg range on the cable wrap, it is almost (not quite) impossible to ever need to force a wrap.] _Data from the EOS delivery acceptance tests: Az ±220deg (440deg range). -224deg < Rot < 256deg (480deg range)._
 
 
 ## Proposed agenda
